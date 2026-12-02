@@ -10,8 +10,11 @@ members of your Cloudflare account can open it, and they sign in with their Clou
 | File                           | What it is                                             |
 | ------------------------------ | ------------------------------------------------------ |
 | `alchemy.run.ts`               | The stack.                                             |
-| `src/dashboard.ts`             | The Worker: the dashboard, its data and who may enter. |
+| `dashboard.ts`                 | The Worker: the dashboard, its data and who may enter. |
 | `.github/workflows/deploy.yml` | A deploy on each push to `main`.                       |
+
+Alchemy bundles the file that default-exports a Worker as its script, so the Worker has a file of
+its own.
 
 The dashboard is a part of
 [`@samebase/alchemy-kit`](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#dashboard).
@@ -43,7 +46,7 @@ The workflow does nothing until the variable is there.
 
 ## Change who may enter
 
-The `access` in `src/dashboard.ts` is a Cloudflare Access application. For everyone with an email
+The `access` in `dashboard.ts` is a Cloudflare Access application. For everyone with an email
 address of one domain:
 
 ```ts
