@@ -1,0 +1,25 @@
+{
+  "name": "alchemy-dashboard",
+  "private": true,
+  "description": "A dashboard for the Alchemy v2 stacks of a Cloudflare account, as one stack with one Worker",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "alchemy deploy --stage prod",
+    "destroy": "alchemy destroy --stage prod",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.87",
+    "@effect/platform-node": "4.1.4",
+    "@samebase/alchemy-kit": "0.10.0",
+    "@types/node": "24.19.2",
+    "alchemy": "2.0.0-beta.87",
+    "effect": "4.1.4",
+    "typescript": "6.0.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.14.0"
+}

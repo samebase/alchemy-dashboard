@@ -1,0 +1,5 @@
+allowBuilds:
+  workerd: true
+# pnpm waits a day before it installs a new release. This one release may install at once.
+minimumReleaseAgeExclude:
+  - "@samebase/alchemy-kit@0.10.0"
