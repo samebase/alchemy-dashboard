@@ -7,16 +7,12 @@ as a diagram of its resources.
 This repository is the whole setup: one stack and one Worker, behind Cloudflare Access. Only the
 members of your Cloudflare account can open it, and they sign in with their Cloudflare account.
 
-| File                           | What it is                                             |
-| ------------------------------ | ------------------------------------------------------ |
-| `alchemy.run.ts`               | The stack.                                             |
-| `dashboard.ts`                 | The Worker: the dashboard, its data and who may enter. |
-| `.github/workflows/deploy.yml` | A deploy on each push to `main`.                       |
+| File                           | What it is                                         |
+| ------------------------------ | -------------------------------------------------- |
+| `alchemy.run.ts`               | The stack, which yields the predefined Worker.     |
+| `.github/workflows/deploy.yml` | A deploy on each push to `main`.                   |
 
-Alchemy bundles the file that default-exports a Worker as its script, so the Worker has a file of
-its own.
-
-The dashboard is a part of
+The Worker is `@samebase/alchemy-kit/dashboard/worker`, a part of
 [`@samebase/alchemy-kit`](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#dashboard).
 
 ## Deploy from your computer
@@ -44,14 +40,17 @@ account has none.
 
 The workflow does nothing until the variable is there.
 
+## Settings
+
+Variables of the shell that deploys set the Worker's name, a custom domain and the state store. The
+[kit's README](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#dashboard) lists
+them.
+
 ## Change who may enter
 
-The `access` in `dashboard.ts` is a Cloudflare Access application. For everyone with an email
-address of one domain:
-
-```ts
-access: { policies: [{ decision: "allow", include: [{ emailDomain: "example.com" }] }] },
-```
+The predefined Worker lets in the members of your Cloudflare account. For another rule, such as
+everyone with an email address of one domain, build the Worker from its parts: the kit's README
+shows how.
 
 ## Remove it
 
