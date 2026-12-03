@@ -4,7 +4,7 @@ allowBuilds:
 # once. Remove the list after 2026-12-04 20:24 UTC.
 minimumReleaseAgeExclude:
   - "@samebase/alchemy-kit@0.12.0"
-  - "@samebase/alchemy-kit@0.13.0"
+  - "@samebase/alchemy-kit@0.13.1"
   - "@alchemy.run/acme@2.0.0-beta.88"
   - "@alchemy.run/cloudflare-runtime@2.0.0-beta.88"
   - "@alchemy.run/cloudflare@2.0.0-beta.88"
