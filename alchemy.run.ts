@@ -1,5 +1,5 @@
 import * as Cloudflare from "@alchemy.run/cloudflare";
-import Dashboard from "@samebase/alchemy-kit/dashboard/worker";
+import Dashboard from "@alchemy.run/dashboard/Worker";
 import * as Alchemy from "alchemy";
 import * as Effect from "effect/Effect";
 
