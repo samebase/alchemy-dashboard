@@ -12,8 +12,8 @@ members of your Cloudflare account can open it, and they sign in with their Clou
 | `alchemy.run.ts`               | The stack, which yields the predefined Worker.     |
 | `.github/workflows/deploy.yml` | A deploy on each push to `main`.                   |
 
-The Worker is `@samebase/alchemy-kit/dashboard/worker`, a part of
-[`@samebase/alchemy-kit`](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#dashboard).
+The Worker is `@alchemy.run/dashboard/Worker`, from the preview build of
+[alchemy-run/alchemy#4111](https://github.com/alchemy-run/alchemy/pull/4111).
 
 ## Deploy from your computer
 
@@ -43,13 +43,13 @@ The workflow does nothing until the variable is there.
 ## Settings
 
 Variables of the shell that deploys set the Worker's name, a custom domain and the state store. The
-[kit's README](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#dashboard) lists
-them.
+[package's README](https://github.com/nicu-chiciuc/alchemy/tree/feat/dashboard/packages/dashboard#readme)
+lists them.
 
 ## Change who may enter
 
 The predefined Worker lets in the members of your Cloudflare account. For another rule, such as
-everyone with an email address of one domain, build the Worker from its parts: the kit's README
+everyone with an email address of one domain, build the Worker from its parts: the package's README
 shows how.
 
 ## Remove it
