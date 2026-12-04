@@ -173,8 +173,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0(effect@4.2.0)(redis@6.4.0)
       '@samebase/alchemy-kit':
-        specifier: 0.13.1
-        version: 0.13.1(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261129.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.19.2)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)(typescript@6.0.3))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)
+        specifier: 0.14.0
+        version: 0.14.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261129.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.19.2)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)(typescript@6.0.3))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)
       '@types/node':
         specifier: 24.19.2
         version: 24.19.2
@@ -701,8 +701,8 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@samebase/alchemy-kit@0.13.1':
-    resolution: {integrity: sha512-Urxsdn6NUt7vHBcpH3AedPleLqyKTiFL7BAujbAI57tKFfo6cac4GG7RzVftrYKC8Q12OfbGqn3y4lsFM0v5UQ==}
+  '@samebase/alchemy-kit@0.14.0':
+    resolution: {integrity: sha512-R9WlSOtwNmGAHsHc4RX+aVQ5S0+VWcBYm01RfFk7VaYk4RHLtzR7PdrzgVPnJ0xPdmBY+S+2yjoXUBjQpXpbaQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -1280,7 +1280,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@samebase/alchemy-kit@0.13.1(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261129.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.19.2)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)(typescript@6.0.3))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)':
+  '@samebase/alchemy-kit@0.14.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261129.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.19.2)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)(typescript@6.0.3))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1))(effect@4.2.0)':
     dependencies:
       alchemy: 2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.1)
       effect: 4.2.0
